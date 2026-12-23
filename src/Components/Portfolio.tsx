@@ -176,15 +176,15 @@ const PortfolioSection: React.FC = () => {
 
   const projects: ProjectItem[] = [
     // 1. VisioNex
-    {
-      image: "/visionex.png",
-      title: "VisioNex",
-      subtitle:
-        "PyTorch-based CNN Computer Vision platform for CIFAR-10 image classification with real-time probabilistic confidence analysis and Top-3 predictions.",
-      demo: "https://visio-nex.vercel.app/",
-      github: "https://github.com/shivansh4565/VisioNex",
-      tags: ["PyTorch CNN", "Computer Vision", "FastAPI", "React", "Tailwind CSS"],
-    },
+    // {
+    //   image: "/visionex.png",
+    //   title: "VisioNex",
+    //   subtitle:
+    //     "PyTorch-based CNN Computer Vision platform for CIFAR-10 image classification with real-time probabilistic confidence analysis and Top-3 predictions.",
+    //   demo: "https://visio-nex.vercel.app/",
+    //   github: "https://github.com/shivansh4565/VisioNex",
+    //   tags: ["PyTorch CNN", "Computer Vision", "FastAPI", "React", "Tailwind CSS"],
+    // },
 
     // 2. DubSync AI 2.0
     {
