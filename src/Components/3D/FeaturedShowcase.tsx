@@ -19,7 +19,7 @@ interface FeaturedProject {
 }
 
 const featuredList: FeaturedProject[] = [
-  {
+ /* {
     title: "VisioNex",
     category: "Deep Learning & Computer Vision",
     tagline:
@@ -34,7 +34,7 @@ const featuredList: FeaturedProject[] = [
       "Production-grade FastAPI PyTorch backend integrated with Vite & Tailwind CSS",
     ],
     techStack: ["PyTorch", "Torchvision", "FastAPI", "Python", "React", "Tailwind CSS", "Vite"],
-  },
+  }, */
   {
     title: "DubSync AI 2.0",
     category: "Generative AI & Multimodal Video Dubbing",
